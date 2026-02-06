@@ -1,0 +1,72 @@
+.screen-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.heading {
+  font-family: 'Ember Modern Display Standard', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+  color: #0f1111;
+  margin: 0;
+}
+
+.body-text {
+  font-family: 'Amazon Ember Display', Arial, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.33;
+  color: #232f3e;
+  margin: 0;
+}
+
+.delivery-card {
+  background: #eff8fc;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card-inner {
+  background: #fff;
+  border: 1px solid rgba(66, 66, 66, 0.1);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.benefits-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.subheading {
+  font-family: 'Ember Modern Display Standard', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.11;
+  color: #232f3e;
+  margin: 0;
+}
+
+.check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-text {
+  font-family: 'Amazon Ember Display', Arial, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #191919;
+  margin: 0;
+}

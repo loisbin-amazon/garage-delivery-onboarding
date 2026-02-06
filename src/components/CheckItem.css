@@ -1,0 +1,44 @@
+.check-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #000;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.check-text-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.check-text {
+  font-size: 15px;
+  line-height: 1.4;
+  color: #191919;
+  font-family: 'Amazon Ember Display', Arial, sans-serif;
+}
+
+.badge {
+  background: #ccf5c8;
+  border: 1px solid #75d46b;
+  border-radius: 1000px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000;
+  line-height: 1;
+  font-family: 'Ember Modern Display Standard', Arial, sans-serif;
+}
